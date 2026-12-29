@@ -1,0 +1,4 @@
+this-is-bump-root
+
+This is the legacy Java EE implementation of AO Web Resources Taglib.  This does not make semver guarantees and will stay 0.6.*
+even if includes MINOR updates.
